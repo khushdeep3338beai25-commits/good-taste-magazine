@@ -8,40 +8,6 @@ Good Taste Magazine is a modern digital editorial platform that brings together 
 🌐 **Live Website:** https://good-taste-magazine-5ikbldl3f.vercel.app
 
 
-## 🚀 Getting Started
-
-Follow these steps to run the project locally.
-
-**1. Clone the repository**
-
-```bash
-git clone YOUR_REPOSITORY_URL
-```
-
-**2. Navigate to the project directory**
-
-```bash
-cd good-taste-magazine
-```
-
-**3. Start a local development server**
-
-```bash
-python3 -m http.server 8000
-```
-
-**4. Open in your browser**
-
-Visit:
-
-```text
-http://localhost:8000
-```
-
-You can also open `index.html` directly in your browser.
-
----
-
 ## 📄 Website Pages
 
 ### 🏠 Home
