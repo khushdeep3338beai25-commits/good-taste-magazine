@@ -8,25 +8,6 @@ Good Taste Magazine is a modern digital editorial platform that brings together 
 🌐 **Live Website:** https://good-taste-magazine-5ikbldl3f.vercel.app
 
 
-## 📁 Project Structure
-
-```text
-good-taste-magazine/
-│
-├── index.html
-├── stories.html
-├── styles.css
-├── script.js
-│
-├── assets/
-│   ├── images/
-│   └── fonts/
-│
-└── README.md
-```
-
----
-
 ## 🚀 Getting Started
 
 Follow these steps to run the project locally.
