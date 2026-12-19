@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-&#x20; 🌐 \<a href="[https://good-taste-magazine-5ikbldl3f.vercel.app](https://good-taste-magazine-5ikbldl3f.vercel.app)">\<strong>Explore Live Website\</strong>\</a>
+&#x20; 🌐<a href="[https://good-taste-magazine-5ikbldl3f.vercel.app](https://good-taste-magazine-5ikbldl3f.vercel.app)"><strong>Explore Live Website</strong></a>
 </p>
 
 ---
