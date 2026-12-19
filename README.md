@@ -9,22 +9,6 @@ Good Taste Magazine is a modern digital editorial platform that brings together 
 
 ---
 
-## ✨ Features
-
-- 📰 Modern digital editorial magazine experience
-- 🍽️ Curated food, restaurant, fashion, and culture stories
-- 📖 Interactive magazine-style homepage
-- 🔍 Searchable and filterable story archive
-- 🌙 Light and dark theme functionality
-- 🖼️ High-quality editorial photography
-- 🎨 Elegant typography and minimalist visual design
-- 📱 Fully responsive across desktop, tablet, and mobile
-- 🧭 Responsive mobile navigation
-- 📂 Dedicated homepage and stories pages
-- ⚡ Smooth and intuitive browsing experience
-
----
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
