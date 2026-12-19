@@ -2,15 +2,15 @@
 
 ### A Digital Editorial Experience for Food, Fashion & Culture
 
-\<p align="center">   \<strong>Discover stories. Explore culture. Celebrate good taste.\</strong> \</p>
+<p align="center"> <strong>Discover stories. Explore culture. Celebrate good taste.</strong></p>
 
-\<p align="center">
+<p align="center">
 &#x20; A beautifully crafted digital magazine celebrating the art of food, fashion, restaurants, and contemporary culture through immersive visuals and editorial storytelling.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; 🌐 \<a href="[https://good-taste-magazine-5ikbldl3f.vercel.app](https://good-taste-magazine-5ikbldl3f.vercel.app)">\<strong>Explore Live Website\</strong>\</a>
-\</p>
+</p>
 
 ---
 
